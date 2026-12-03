@@ -51,6 +51,7 @@ This repository maintains a comprehensive, community-curated list of **SaaS plat
 | **[Consentmanager](https://www.consentmanager.net/)** 📊 | **~$10M+ ARR** | **€9 / month** | **Forever free** (up to 10,000 pageviews/month for 1 domain) | ML-powered A/B testing (+15% consent conversion), 3M+ cookie database, automatic script blocker, IAB TCF v2.3 certified, 100% EU data sovereignty. |
 | **[Termly](https://termly.io/)** 📄 | **~$8M+ ARR** | **$10 / month** *(billed annually)* | **Forever free** (up to 10,000 banner views/month for 1 domain) | All-in-one compliance platform featuring cookie consent banner management, privacy policy generators, and terms of service creation for small businesses. |
 | **[Complianz](https://complianz.io/)** 🔌 | **~$5M+ ARR** | **$49 / year** (~$4.08/month) | **Forever free plugin** (unlimited pageviews on 1 WordPress site) | #1 WordPress cookie banner plugin with **1M+ active installs**. Features plug-and-play setup, automated script blocking, Google CMP certified, IAB TCF v2.3. |
+| **[Orbe](https://orbeconsent.com/)** 🇫🇷 | Not disclosed | See website | 14-day trial, no card | Cookie banner with proof of consent: scans up to 20 pages, blocks scripts, pixels and iframes of known services (including via tag managers) until consent, Google Consent Mode v2 by default, nightly detection of new services with e-mail alert, chained consent log sealed and timestamped every night, exportable. |
 
 ---
 
